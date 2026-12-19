@@ -1,4 +1,4 @@
--- EasyAtlas 0.2.11 | Личные метки из Палпедии
+-- EasyAtlas 0.2.12 | Личные метки из Палпедии
 local path = "/Game/Pal/Blueprint/UI/UserInterface/Map/WBP_MapMarker_Win"
 local classPath = path .. ".WBP_MapMarker_Win_C"
 local utility = StaticFindObject("/Script/Pal.Default__PalUtility")
@@ -420,4 +420,4 @@ RegisterKeyBind(Key.ESCAPE,function()
     if session then ExecuteInGameThread(function() guarded(close) end) end
 end)
 local timer = LoopInGameThreadWithDelay(300,function() guarded(refresh) end)
-print("[EasyAtlas 0.2.11] Loaded (RU/EN)\n")
+print("[EasyAtlas 0.2.12] Loaded (RU/EN)\n")

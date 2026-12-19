@@ -2,7 +2,7 @@
   "ModName": "EasyAtlas - метки в Палпедии",
   "PackageName": "EasyAtlasMap",
   "Thumbnail": "thumbnail.png",
-  "Version": "0.2.11",
+  "Version": "0.2.12",
   "DebugMode": false,
   "Author": "hotnotHD",
   "Dependencies": ["UE4SSExperimentalPW"],
