@@ -1,0 +1,11 @@
+{
+  "ModName": "EasyAtlas - метки в Палпедии",
+  "PackageName": "EasyAtlasMap",
+  "Thumbnail": "thumbnail.png",
+  "Version": "0.2.11",
+  "DebugMode": false,
+  "Author": "hotnotHD",
+  "Dependencies": ["UE4SSExperimentalPW"],
+  "Tags": ["UE4SS", "User Interface", "Utilities"],
+  "InstallRule": [{"Type": "Lua", "Targets": ["./Scripts"]}]
+}
